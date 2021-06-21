@@ -1,5 +1,5 @@
 # MVP List
-Light Show is a clone of OpenTable, which is a real-time online reservation application for dine-in restaurants. Users can explore nearby restaurants, see available reservations, make bookings, and leave reviews.
+Light Show is an interactive digital fireworks show that allows the user to launch his own customized fireworks, or just enjoy the show.
 ## 1. Setup backdrop and create Fireworks (Tues 22 June 2021, 1-Day)
 - Illustrate an nighttime urban backdrop.
 - Create 4+ different types of fireworks, each with their own unique effects.  Fireworks will be affected by gravity and launch angle.  
